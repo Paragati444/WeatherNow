@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WeatherNow — a clean city weather dashboard.">
+  <title>WeatherNow | City Weather Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="WeatherNow home">
+        <span class="brand-mark" aria-hidden="true">☀</span>
+        <span>weather<span class="brand-accent">now</span></span>
+      </a>
+      <p class="topbar-note">YOUR DAILY WEATHER COMPANION</p>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">TUESDAY, 15 DECEMBER</p>
+        <h1 id="page-title">Good afternoon.</h1>
+        <p class="intro-copy">Here’s what the weather looks like today.</p>
+      </div>
+      <div class="location-pill"><span aria-hidden="true">📍</span> Sample forecast</div>
+    </section>
+
+    <section class="search-panel" aria-label="Search for a city">
+      <form class="search-form" action="#" method="get">
+        <label class="visually-hidden" for="city-search">Enter city name</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="city-search" name="city" type="search" placeholder="Search for a city..." autocomplete="off">
+        <button type="submit">Search <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="search-hint">Try a city name, e.g. Mumbai or Pune</p>
+    </section>
+
+    <section class="current-weather" aria-labelledby="current-heading">
+      <div class="current-main">
+        <div>
+          <p class="card-kicker">CURRENT WEATHER</p>
+          <h2 id="current-heading">Pune, India</h2>
+          <p class="weather-description">Mostly sunny</p>
+          <p class="updated">Feels like 27° · Tuesday, 2:30 PM</p>
+        </div>
+        <div class="current-icon" role="img" aria-label="Sun behind a cloud">🌤️</div>
+      </div>
+      <div class="temperature-block">
+        <p class="temperature">29<span>°</span></p>
+        <p class="temperature-label">Clear skies and a gentle breeze</p>
+      </div>
+      <div class="weather-details">
+        <article class="detail-item">
+          <span class="detail-icon" aria-hidden="true">💨</span>
+          <div><p class="detail-label">WIND SPEED</p><p class="detail-value">12 <span>km/h</span></p></div>
+        </article>
+        <article class="detail-item">
+          <span class="detail-icon" aria-hidden="true">💧</span>
+          <div><p class="detail-label">HUMIDITY</p><p class="detail-value">64<span>%</span></p></div>
+        </article>
+        <article class="detail-item">
+          <span class="detail-icon" aria-hidden="true">☀️</span>
+          <div><p class="detail-label">UV INDEX</p><p class="detail-value">Moderate</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="forecast-section" aria-labelledby="forecast-heading">
+      <div class="section-heading">
+        <div>
+          <p class="card-kicker">PLAN AHEAD</p>
+          <h2 id="forecast-heading">7-day forecast</h2>
+        </div>
+        <p class="forecast-note">The week at a glance</p>
+      </div>
+
+      <div class="forecast-list">
+        <article class="forecast-card">
+          <p class="forecast-day">Wed</p><span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+          <p class="forecast-condition">Sunny</p><p class="forecast-temp">30° <span>19°</span></p>
+        </article>
+        <article class="forecast-card">
+          <p class="forecast-day">Thu</p><span class="forecast-icon" role="img" aria-label="Partly cloudy">🌤️</span>
+          <p class="forecast-condition">Partly cloudy</p><p class="forecast-temp">29° <span>18°</span></p>
+        </article>
+        <article class="forecast-card">
+          <p class="forecast-day">Fri</p><span class="forecast-icon" role="img" aria-label="Cloudy">☁️</span>
+          <p class="forecast-condition">Cloudy</p><p class="forecast-temp">27° <span>18°</span></p>
+        </article>
+        <article class="forecast-card">
+          <p class="forecast-day">Sat</p><span class="forecast-icon" role="img" aria-label="Light rain">🌦️</span>
+          <p class="forecast-condition">Light rain</p><p class="forecast-temp">26° <span>19°</span></p>
+        </article>
+        <article class="forecast-card">
+          <p class="forecast-day">Sun</p><span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+          <p class="forecast-condition">Sunny</p><p class="forecast-temp">30° <span>20°</span></p>
+        </article>
+        <article class="forecast-card">
+          <p class="forecast-day">Mon</p><span class="forecast-icon" role="img" aria-label="Partly cloudy">🌤️</span>
+          <p class="forecast-condition">Partly cloudy</p><p class="forecast-temp">28° <span>19°</span></p>
+        </article>
+        <article class="forecast-card">
+          <p class="forecast-day">Tue</p><span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+          <p class="forecast-condition">Sunny</p><p class="forecast-temp">31° <span>20°</span></p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p><span class="footer-mark">☀</span> WeatherNow</p>
+      <p>Week 1 · Static UI concept · Sample weather data</p>
+    </footer>
+  </main>
+</body>
+</html>
