@@ -21,3 +21,14 @@ A responsive, static weather dashboard created for Week 1 of the SkillMe Full St
 
 ## Note
 All weather values are sample/demo data for the Week 1 static UI. Search and live weather functionality are not implemented in this milestone.
+## Development & Testing
+- Built using semantic HTML5 and modern CSS.
+- Used Flexbox for the dashboard layout and forecast cards.
+- Added responsive styles for smaller screens.
+- Tested locally using VS Code Live Server.
+- Kept HTML, CSS and JavaScript in separate files.
+
+## Future Improvements
+- Add city search functionality using JavaScript.
+- Fetch real-time weather data from the Open-Meteo API.
+- Add saved cities and weather updates.
