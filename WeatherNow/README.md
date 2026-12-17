@@ -1,34 +1,52 @@
 # WeatherNow — City Weather Dashboard
 
-A responsive, static weather dashboard created for Week 1 of the SkillMe Full Stack Engineer program.
+A responsive city weather dashboard developed as part of my SkillMe Remote Full Stack Engineer Internship.
 
-## Features
-- Accessible city search form with a visible screen-reader label
-- Current weather card with sample city, temperature, condition, wind speed and humidity
-- Seven reusable forecast cards
-- Responsive layout with horizontally scrollable forecast cards on small screens
-- CSS custom properties for consistent colours, spacing and typography
-- No inline CSS styles
+## Week 1 — Static Dashboard Layout
 
-## Project files
-- `index.html` — semantic page structure and sample weather content
-- `style.css` — layout, colours, cards and responsive styles
-- `script.js` — reserved for later JavaScript milestones
+- Created the dashboard using HTML5 and CSS3.
+- Designed a clean and modern weather interface.
+- Added current weather information and a 7-day forecast layout.
+- Used Flexbox and CSS Grid.
+- Added responsive styling for smaller screens.
 
-## Run locally
-1. Download or clone this repository.
-2. Open `index.html` in a browser.
+## Week 2 — Dynamic Weather Rendering with JavaScript
+
+- Created JavaScript data objects for current weather and a 7-day forecast.
+- Rendered weather information dynamically using JavaScript.
+- Generated forecast cards dynamically.
+- Added Celsius and Fahrenheit temperature conversion.
+- Implemented city search with empty-input validation.
+- Added weather condition icons.
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Project Structure
+
+- `index.html` — Page structure
+- `style.css` — Styling and responsive layout
+- `script.js` — Dynamic weather functionality
+- `README.md` — Project documentation
+
+## Run Locally
+
+1. Clone this repository.
+2. Open the WeatherNow folder in VS Code.
+3. Open `index.html` using Live Server.
 
 ## Note
-All weather values are sample/demo data for the Week 1 static UI. Search and live weather functionality are not implemented in this milestone.
-## Development & Testing
-- Built using semantic HTML5 and modern CSS.
-- Used Flexbox for the dashboard layout and forecast cards.
-- Added responsive styles for smaller screens.
-- Tested locally using VS Code Live Server.
-- Kept HTML, CSS and JavaScript in separate files.
 
-## Future Improvements
-- Add city search functionality using JavaScript.
-- Fetch real-time weather data from the Open-Meteo API.
-- Add saved cities and weather updates.
+This version uses sample weather data. City search updates the displayed city name but does not fetch actual weather information yet.
+
+## Upcoming Improvements
+
+- Week 3: Integrate Open-Meteo API for live weather data.
+- Week 4: Add saved cities, responsive polish and deployment improvements.
+
+## Internship
+
+Developed as part of the SkillMe Remote Full Stack Engineer Internship.
