@@ -1,8 +1,7 @@
-
 // WeatherNow — Week 2
 // Dynamic weather dashboard using JavaScript data objects.
-
 // Store all temperatures in Celsius.
+
 const sampleWeather = {
   current: {
     city: "Pune",
@@ -16,7 +15,6 @@ const sampleWeather = {
     uvIndex: "Moderate",
     temperatureLabel: "Clear skies and a gentle breeze"
   },
-
   daily: [
     { date: "2026-12-18", condition: "sunny", high: 30, low: 19 },
     { date: "2026-12-19", condition: "cloudy", high: 29, low: 18 },
@@ -41,7 +39,6 @@ function formatTemperature(celsius) {
   const value = unit === "C"
     ? Math.round(celsius)
     : toFahrenheit(celsius);
-
   return `${value}°`;
 }
 
@@ -53,7 +50,6 @@ function getWeatherEmoji(condition) {
     rain: "🌦️",
     partlycloudy: "🌤️"
   };
-
   return weatherEmojis[condition.toLowerCase()] || "🌤️";
 }
 
@@ -61,30 +57,20 @@ function getWeatherEmoji(condition) {
 function renderCurrent(data) {
   document.querySelector("#current-heading").textContent =
     `${data.city}, ${data.country}`;
-
   document.querySelector(".weather-description").textContent =
     data.description;
-
   document.querySelector(".updated").textContent =
     `Feels like ${formatTemperature(data.feelsLike)} · Updated just now`;
-
   document.querySelector(".current-icon").textContent =
     getWeatherEmoji(data.condition);
-
   document.querySelector(".temperature").innerHTML =
     `${formatTemperature(data.temperature).replace("°", "")}<span>°</span>`;
-
   document.querySelector(".temperature-label").textContent =
     data.temperatureLabel;
 
   const detailValues = document.querySelectorAll(".detail-value");
-
-  detailValues[0].innerHTML =
-    `${data.windSpeed} <span>km/h</span>`;
-
-  detailValues[1].innerHTML =
-    `${data.humidity}<span>%</span>`;
-
+  detailValues[0].innerHTML = `${data.windSpeed} <span>km/h</span>`;
+  detailValues[1].innerHTML = `${data.humidity}<span>%</span>`;
   detailValues[2].textContent = data.uvIndex;
 
   // Update the temperature unit button.
@@ -95,11 +81,9 @@ function renderCurrent(data) {
 // Render the 7-day forecast dynamically.
 function renderForecast(days) {
   const forecastList = document.querySelector(".forecast-list");
-
   forecastList.innerHTML = days.map(day => {
     const dayName = new Date(`${day.date}T12:00:00`)
       .toLocaleDateString("en-IN", { weekday: "short" });
-
     const conditionName =
       day.condition.charAt(0).toUpperCase() +
       day.condition.slice(1);
@@ -107,8 +91,7 @@ function renderForecast(days) {
     return `
       <article class="forecast-card">
         <p class="forecast-day">${dayName}</p>
-        <span class="forecast-icon" role="img"
-          aria-label="${conditionName}">
+        <span class="forecast-icon" role="img" aria-label="${conditionName}">
           ${getWeatherEmoji(day.condition)}
         </span>
         <p class="forecast-condition">${conditionName}</p>
@@ -140,7 +123,6 @@ const searchMessage = document.querySelector("#search-message");
 
 searchForm.addEventListener("submit", (event) => {
   event.preventDefault();
-
   const cityName = cityInput.value.trim();
 
   if (!cityName) {
@@ -149,12 +131,9 @@ searchForm.addEventListener("submit", (event) => {
     return;
   }
 
-  searchMessage.textContent =
-    `Showing sample weather for ${cityName}.`;
-
+  searchMessage.textContent = `Showing sample weather for ${cityName}.`;
   sampleWeather.current.city = cityName;
   renderCurrent(sampleWeather.current);
-
   cityInput.value = "";
 });
 
